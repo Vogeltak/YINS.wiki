@@ -4,4 +4,4 @@ Hier is de volledige documentatie van YINS te vinden. Onderwerpen zijn onderverd
 
 ###Conceptueel model
 
-[>conceptueel model<](https://github.com/Vogeltak/YINS/wiki/Conceptueel-model)
+> [link](https://github.com/Vogeltak/YINS/wiki/Conceptueel-model)
