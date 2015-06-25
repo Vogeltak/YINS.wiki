@@ -12,3 +12,6 @@ De level tilemap is <a href="https://raw.githubusercontent.com/Vogeltak/YINS/mas
 
 ###Documentatie
 De documentatie van de broncode bevindt zich in de broncode zelf, in de vorm van comments. Zie de [project source root](https://github.com/Vogeltak/YINS).
+
+###Evaluatie
+Dit project ging heel vlotjes. De afgelopen twee weken, met ingang van 11 juni, heb ik iedere dag tijd besteed aan de ontwikkeling van dit spel. Met een geschat gemiddelde van 2,5 uur per dag komt de totale ontwikkeltijd uit op 35 uur. Veel van deze tijd ging op aan het bestuderen van documentatie m.b.t. het Phaser framework.
