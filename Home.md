@@ -10,3 +10,6 @@ Hier is de volledige documentatie van YINS te vinden. Onderwerpen zijn onderverd
 
 ###Logboek
 > [link](https://github.com/Vogeltak/YINS/wiki/Logboek)
+
+###Bronnen
+> [link](https://github.com/Vogeltak/YINS/wiki/Bronnen)
