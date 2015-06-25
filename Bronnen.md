@@ -2,7 +2,9 @@
 
 ###Phaser game framework
 [Phaser official documentation](http://phaser.io/docs)  
-[Phaser official examples](http://phaser.io/examples)
+[Phaser official examples](http://phaser.io/examples)  
+[Forum posts van html5gamedevs.com](http://www.html5gamedevs.com/forum/14-phaser/)  
+[O.a. voor time functions, Mozilla Developers Network](https://developer.mozilla.org/nl/docs/Web/JavaScript)
 
 ###Art / Spritesheet
 [Kenney platformer pixel redux](http://opengameart.org/content/platformer-art-pixel-redux)
