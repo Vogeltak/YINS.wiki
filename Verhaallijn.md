@@ -1,1 +1,3 @@
 #Verhaallijn
+
+De speler is een testobject voor een onbekende organisatie. Zijn leven is niet meer van belang. Het enige nut van zijn bestaan is het testen van de monsterkamer. De organisatie wil de wereld overnemen met hun monsterklonen die ze nu al eindeloos kunnen spawnen. De monsters moeten nog veel sterker gemaakt worden, aangezien de speler niet direct dood is gegaan. Je wil jouw moederorganisatie graag helpen en doet daarom extra je best en doodt zoveel mogelijk monsters. Door zoveel mogelijk monsters te doden help je je organistatie enorm en krijg je een hogere score binnen je organisatie.
