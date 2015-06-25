@@ -1,5 +1,7 @@
 #Logboek
 
+Voor een overzicht van mijn activiteiten m.b.t. YINS, zie de [commit history](https://github.com/Vogeltak/YINS/commits/master)
+
 ###Titel
 YINS  
 Dit is een recursief acroniem voor **YINS Is Not Supercratebox**. [Supercratebox](http://supercratebox.com) is een spel gemaakt door [Vlambeer](http://vlambeer.com/) waar ik mij door heb laten inspireren voor dit project.
